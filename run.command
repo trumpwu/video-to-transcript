@@ -22,7 +22,7 @@ source "$VENV_DIR/bin/activate"
 python -m pip install --upgrade pip >/dev/null
 python -m pip install -r "$PROJECT_DIR/requirements.txt"
 
-MODEL="${MODEL:-distil-large-v3}"
+MODEL="${MODEL:-large-v3}"
 LANGUAGE="${LANGUAGE:-auto}"
 BEAM_SIZE="${BEAM_SIZE:-1}"
 

@@ -42,22 +42,7 @@ Traditional Chinese, English, Japanese, and Korean.
 
 ## Model Options
 
-Default behavior is speed-first:
-
-- Default model: `distil-large-v3` (faster, good quality)
-- High-quality option: `large-v3` (slower, better accuracy)
-
-To switch model on macOS, run from Terminal:
-
-```bash
-MODEL=large-v3 ./run.command
-```
-
-To switch model on Windows (PowerShell):
-
-```powershell
-$env:MODEL="large-v3"; .\run_windows.bat
-```
+This project uses `large-v3` as the only built-in model by default for best multilingual accuracy.
 
 ## Language Options
 
@@ -102,6 +87,22 @@ Meeting notes are generated offline with rule-based extraction:
 - Speaker diarization (who said what) is not enabled by default.
 - Meeting notes are rule-based; they are useful as a draft and may need editing.
 
+## Current Status and Roadmap
+
+Current implementation status:
+
+- Batch transcription pipeline is implemented (`.srt`, `.txt`, `.meeting.md`).
+- Language auto-detection and manual language override are implemented.
+- Meeting notes are generated with offline rule-based extraction.
+
+Planned improvements:
+
+- Add speaker diarization support (identify who said what).
+- Improve action item extraction (auto owner/due date/status suggestions).
+- Add acceleration options (GPU/MPS where available).
+- Expand model choices for different speed/quality trade-offs.
+- Add explicit progress checklist for easier project tracking.
+
 ## Troubleshooting
 
 - `python3 not found`:
@@ -112,5 +113,5 @@ Meeting notes are generated offline with rule-based extraction:
   - Confirm source videos are in `input_videos/`.
   - Confirm extension is one of `.mp4 .mov .m4v .mkv .avi .webm`.
 - Slow speed:
-  - Keep default model `distil-large-v3`.
+  - Keep default model `large-v3`.
   - Run on shorter clips first to verify setup.

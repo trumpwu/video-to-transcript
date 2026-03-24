@@ -29,7 +29,7 @@ call "%VENV_DIR%\Scripts\activate.bat"
 python -m pip install --upgrade pip >nul
 python -m pip install -r "%PROJECT_DIR%\requirements.txt"
 
-if "%MODEL%"=="" set "MODEL=distil-large-v3"
+if "%MODEL%"=="" set "MODEL=large-v3"
 if "%LANGUAGE%"=="" set "LANGUAGE=auto"
 if "%BEAM_SIZE%"=="" set "BEAM_SIZE=1"
 

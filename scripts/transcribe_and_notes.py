@@ -29,9 +29,9 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument(
         "--model",
-        default="distil-large-v3",
-        choices=["distil-large-v3", "large-v3"],
-        help="Whisper model (default: fast).",
+        default="large-v3",
+        choices=["large-v3"],
+        help="Whisper model.",
     )
     parser.add_argument(
         "--language",
