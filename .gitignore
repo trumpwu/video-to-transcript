@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+
+# Local runtime outputs
+outputs/*
+!outputs/.gitkeep
+
+# Keep sample folder but avoid committing large source videos by default
+input_videos/*
+!input_videos/.gitkeep
+
+# Whisper and HF caches
+.cache/
+~/.cache/huggingface/
